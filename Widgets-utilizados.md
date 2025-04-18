@@ -1,4 +1,4 @@
-Descrição e principais parametros dos widgets apresentados na 
+Descrição e principais parametros dos widgets apresentados nas paginas do prototipo
 
 ***
 
